@@ -1,3 +1,6 @@
+# Line Endings #
+This project uses purely Unix line endings for all files (LF).
+
 # If statements and for loops #
 
 If statements and for loops should always have the '{' and '}' on a new line.
