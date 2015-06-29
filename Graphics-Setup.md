@@ -1,0 +1,1 @@
+[This is the current VRAM BG allocation](http://mtheall.com/vram.html#SUB=1&T0=1&NT0=256&MB0=0&TB0=1&S0=3&T2=4&NT2=256&MB2=4&TB2=6&S2=2)
