@@ -1,3 +1,5 @@
+# Spacing
+This project uses only tab characters rather than spaces.
 # Line Endings #
 This project uses purely Unix line endings for all files (LF).
 
