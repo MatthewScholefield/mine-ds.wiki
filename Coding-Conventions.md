@@ -152,3 +152,15 @@ if (isWifi() && isHost()==false)
 else if (isWifi())
 	message = "The host";
 ```
+
+
+# References #
+
+The & operator for references should be prepended to the variable name. With the exception to Assembly functions, all structures should be passed via reference, and not by pointer.
+
+```
+void jungleBiome(WorldObject &world, int startx, int endx)
+{
+...
+}
+```
